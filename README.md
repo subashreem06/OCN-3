@@ -37,7 +37,7 @@ a
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
   
 ## TABULATION 
-<img width="1599" height="1200" alt="465e4bf2-0fa9-4157-998f-c98d19076e06" src="https://github.com/user-attachments/assets/a584f4db-3142-44ae-8617-cc01c933c8b7" />
+<img width="1600" height="1451" alt="WhatsApp Image 2026-12-08 at 11 07 31 PM" src="https://github.com/user-attachments/assets/ce46233d-c589-4f54-9894-b2fad3adcebe" />
 
 
 ---
